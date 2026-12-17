@@ -64,6 +64,25 @@
  <main class="hero"><div class="hero-inner"><div class="eyebrow"><i></i> A little more in control</div><h1 class="brand">S<span>Plan</span>.</h1><p class="tagline">Your school life, in order.</p><div class="hero-rule"></div><p class="welcome" id="welcomeText">A clear space for everything ahead.</p><section class="feature-grid" aria-label="SPlan sections"><div class="feature-card"><div class="feature-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 9h18M8 13h3M8 17h7"/></svg></div><div><h2>Planning</h2><p>Keep your days in perspective.</p></div></div><div class="feature-card" id="notesCard" role="button" tabindex="0" aria-label="Open Notes"><div class="feature-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg></div><div><h2>Notes</h2><p>Your thoughts, all in one place.</p></div></div><div class="feature-card"><div class="feature-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="17" rx="2"/><path d="M8 2v4M16 2v4M8 11l1.5 1.5L12 10M14 12h2M8 17h8"/></svg></div><div><h2>To-Do Lists</h2><p>Tasks waiting to be checked off.</p></div></div><div class="feature-card"><div class="feature-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/><path d="M8 7h8M8 11h8"/></svg></div><div><h2>Your Studies</h2><p>A home for your school subjects.</p></div></div></section></div></main>
  <div class="corner-note">SPLAN &nbsp;·&nbsp; YOUR SPACE TO PLAN</div>
 </div>
+<section class="section-page" id="notesPage" aria-label="Notes workspace">
+ <div class="section-top"><button class="back-home" id="notesBack">← Back to home</button><div class="eyebrow"><i></i> Your personal space</div></div>
+ <div class="section-heading"><h1>Notes.</h1><p>Thoughts, ideas, reminders — keep them somewhere safe.</p></div>
+ <div class="notes-wrap">
+  <form class="note-compose" id="noteForm">
+   <input id="noteTitle" maxlength="90" placeholder="Give your note a title..." aria-label="Note title">
+   <textarea id="noteBody" placeholder="Start writing here..." aria-label="Note content" required></textarea>
+   <div class="note-compose-bottom"><div class="note-colors" id="noteColors"><span>NOTE COLOR</span>
+    <button type="button" class="color-dot selected" data-color="#f5edcf" style="background:#f5edcf" aria-label="Cream"></button>
+    <button type="button" class="color-dot" data-color="#e4eee1" style="background:#e4eee1" aria-label="Sage"></button>
+    <button type="button" class="color-dot" data-color="#e7edf5" style="background:#e7edf5" aria-label="Blue"></button>
+    <button type="button" class="color-dot" data-color="#f3e4e4" style="background:#f3e4e4" aria-label="Rose"></button>
+    <button type="button" class="color-dot" data-color="#eee7f3" style="background:#eee7f3" aria-label="Lavender"></button>
+    <button type="button" class="color-dot" data-color="#f0e8dd" style="background:#f0e8dd" aria-label="Sand"></button>
+   </div><button class="save-note" type="submit" id="noteSave">Save note</button></div>
+  </form>
+  <div class="notes-grid" id="notesGrid"></div>
+ </div>
+</section>
 <div class="modal-backdrop" id="editModal"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="editTitle">
  <div class="modal-head"><div><h2 id="editTitle">Make it yours.</h2><p>Your profile, your details, your space.</p></div><button class="close" data-close="editModal" aria-label="Close">×</button></div>
  <form id="profileForm">
